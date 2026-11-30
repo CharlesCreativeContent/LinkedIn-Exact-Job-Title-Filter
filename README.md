@@ -3,7 +3,7 @@
 
 **Your job search. Your keywords. Your results.**
 
-![LinkedIn Exact Job Title Filter Screenshot](./Screenshot_Linkedin.png)
+![LinkedIn Exact Job Title Filter Screenshot](./Screenshot%20Linkedin.png)
 
 ## Overview
 
