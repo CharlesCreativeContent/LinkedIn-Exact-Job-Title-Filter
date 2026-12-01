@@ -25,28 +25,6 @@ For example, filtering for "Developer Advocate" will display Senior Developer Ad
 - Local browser processing.
 - No accounts, API keys, or subscriptions required.
 
-## Installation
-
-### Manual Installation
-
-1. Download or clone this repository.
-2. Add your `icons` folder beside `manifest.json`.
-3. Ensure the icons folder contains:
-   - `icon16.png`
-   - `icon32.png`
-   - `icon48.png`
-   - `icon96.png`
-   - `icon128.png`
-4. Navigate to `chrome://extensions`.
-5. Enable Developer mode.
-6. Click **Load unpacked**.
-7. Select the extension folder.
-8. Open or refresh LinkedIn Jobs.
-
-### Updating an Existing Installation
-
-Replace the existing extension files while retaining your icons folder. Reload the extension from `chrome://extensions` and refresh LinkedIn Jobs.
-
 ## How to Use
 
 1. Navigate to LinkedIn Jobs.
